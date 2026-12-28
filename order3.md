@@ -64,13 +64,13 @@ The equivalence may be found using the method in [[5](#ref-5)], as implemented i
 ## References
 
 <a id="ref-1"></a>
-**[1]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  Explicit n-descent on elliptic curves, I. Algebra, *J. reine angew. Math.* **615** (2008), 121–155.
+**[1]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  Explicit *n*-descent on elliptic curves, I. Algebra, *J. reine angew. Math.* **615** (2008), 121–155.
 
 <a id="ref-2"></a>
-**[2]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, Explicit n-descent on elliptic curves, II. Geometry, *J. reine angew. Math.* **632** (2009), 63–84.
+**[2]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, Explicit *n*-descent on elliptic curves, II. Geometry, *J. reine angew. Math.* **632** (2009), 63–84.
 
 <a id="ref-3"></a>
-**[3]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, Explicit n-descent on elliptic curves, III. Algorithms, *Math. Comp.* **84** (2015), no. 292, 895–922.
+**[3]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, Explicit *n*-descent on elliptic curves, III. Algorithms, *Math. Comp.* **84** (2015), no. 292, 895–922.
 
 <a id="ref-4"></a>
 **[4]** J.E. Cremona, T.A. Fisher and M. Stoll, Minimisation and reduction of 2-, 3- and 4-coverings of elliptic curves, *Algebra & Number Theory* **4** (2010), no. 6, 763–820.
