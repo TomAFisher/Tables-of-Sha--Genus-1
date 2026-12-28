@@ -10,7 +10,7 @@ We list elements of order 3 in the Tate–Shafarevich group for elliptic curves 
 - [300000–399999](sha3eqns.300000-399999)
 - [400000–499999](sha3eqns.400000-499999)
 - [500000-99999999](sha3eqns.500000-99999999)
-- [100000000-299999999](sha3eqns.100000000-299999999]
+- [100000000-299999999](sha3eqns.100000000-299999999)
 
 ## Format of the data
 
@@ -37,7 +37,7 @@ The ternary cubics listed are minimised and reduced in the sense described in [[
 
 ## Computation and related data
 
-These tables were constructed using programs written in [Magma](https://magma.maths.usyd.edu.au/magma/) by Michael Stoll, Steve Donnelly and myself, based on the papers [1](#ref-1), [2](#ref-2), [3](#ref-3), [4](#ref-4).
+These tables were constructed using programs written in [Magma](https://magma.maths.usyd.edu.au/magma/) by Michael Stoll, Steve Donnelly and myself, based on the papers [[1](#ref-1), [2](#ref-2), [3](#ref-3), [4](#ref-4)].
 
 An earlier version of these tables (dating from 2013) is available [here](https://www.dpmms.cam.ac.uk/~taf1000/g1data/order3.html).
 
@@ -59,35 +59,24 @@ $$
 F( 36x-28y-20z, 9x+48y+15z,9x-32y+35z )  = 2^4 \cdot 3^5 \cdot 5^2 \cdot G(x,y,z).
 $$
 
-The equivalence may be found using the method in [5](#ref-5), as implemented in the Magma function `IsEquivalent`.
+The equivalence may be found using the method in [[5](#ref-5)], as implemented in the Magma function `IsEquivalent`.
 
 ## References
 
 <a id="ref-1"></a>
-**[1]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  
-*Explicit n-descent on elliptic curves, I. Algebra*,  
-J. reine angew. Math. **615** (2008), 121–155.
+**[1]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  *Explicit n-descent on elliptic curves, I. Algebra*, J. reine angew. Math. **615** (2008), 121–155.
 
 <a id="ref-2"></a>
-**[2]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  
-*Explicit n-descent on elliptic curves, II. Geometry*,  
-J. reine angew. Math. **632** (2009), 63–84.
+**[2]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, *Explicit n-descent on elliptic curves, II. Geometry*, J. reine angew. Math. **632** (2009), 63–84.
 
 <a id="ref-3"></a>
-**[3]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  
-*Explicit n-descent on elliptic curves, III. Algorithms*,  
-Math. Comp. **84** (2015), no. 292, 895–922.
+**[3]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, *Explicit n-descent on elliptic curves, III. Algorithms*, Math. Comp. **84** (2015), no. 292, 895–922.
 
 <a id="ref-4"></a>
-**[4]** J.E. Cremona, T.A. Fisher and M. Stoll,  
-*Minimisation and reduction of 2-, 3- and 4-coverings of elliptic curves*,  
-Algebra & Number Theory **4** (2010), no. 6, 763–820.
+**[4]** J.E. Cremona, T.A. Fisher and M. Stoll, *Minimisation and reduction of 2-, 3- and 4-coverings of elliptic curves*, Algebra & Number Theory **4** (2010), no. 6, 763–820.
 
 <a id="ref-5"></a>
-**[5]** T.A. Fisher,  
-*Testing equivalence of ternary cubics*,  
-in Algorithmic number theory, F. Hess, S. Pauli, M. Pohst (eds.),  
-Lecture Notes in Comput. Sci., **4076**, Springer, 2006, 333–345.
+**[5]** T.A. Fisher, *Testing equivalence of ternary cubics*, in Algorithmic number theory, F. Hess, S. Pauli, M. Pohst (eds.), Lecture Notes in Comput. Sci., **4076**, Springer, 2006, 333–345.
 
 ---
 
