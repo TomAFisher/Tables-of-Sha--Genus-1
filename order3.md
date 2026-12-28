@@ -9,7 +9,8 @@ We list elements of order 3 in the Tate–Shafarevich group for elliptic curves 
 - [200000–299999](sha3eqns.200000-299999)
 - [300000–399999](sha3eqns.300000-399999)
 - [400000–499999](sha3eqns.400000-499999)
-- Larger conductor
+- [500000-99999999](sha3eqns.500000-99999999)
+- [100000000-299999999](sha3eqns.100000000-299999999]
 
 ## Format of the data
 
@@ -32,7 +33,7 @@ $$
 
 We have checked that each subgroup of the Selmer group listed has trivial intersection with the image of the Mordell–Weil group. (In all examples so far the Mordell–Weil rank is 0, 1 or 2.) Therefore each cubic listed is a **counterexample to the Hasse principle**.
 
-The ternary cubics listed are minimised and reduced in the sense described in [4](#ref-4). We have also arranged that the reduction mod $p$ at each prime $p$ is geometrically (i.e. over the algebraic closure of $\mathbb{F}_p$) either an irreducible cubic, or the union of a non-singular conic and a line. This guarantees local solubility.
+The ternary cubics listed are minimised and reduced in the sense described in [[4](#ref-4)]. We have also arranged that the reduction mod $p$ at each prime $p$ is geometrically (i.e. over the algebraic closure of $\mathbb{F}_p$) either an irreducible cubic, or the union of a non-singular conic and a line. This guarantees local solubility.
 
 ## Computation and related data
 
@@ -52,24 +53,13 @@ F(x,y,z)={}&3x^3+3y^3+4z^3+8x^2y+4x^2z+4y^2x+2y^2z-4z^2x+7z^2y.
 \end{aligned}
 $$
 
-This is equivalent to Selmer's cubic
+This is equivalent to Selmer's cubic $G(x,y,z)=3x^3+4y^3+5z^3$ via
 
 $$
-G(x,y,z)=3x^3+4y^3+5z^3
+F( 36x-28y-20z, 9x+48y+15z,9x-32y+35z )  = 2^4 \cdot 3^5 \cdot 5^2 \cdot G(x,y,z).
 $$
 
-via
-
-$$
-\begin{aligned}
-F\bigl(&36x-28y-20z,\\
-       &9x+48y+15z,\\
-       &9x-32y+35z\bigr)
-       =2^4 \cdot 3^5 \cdot 5^2 \cdot G(x,y,z).
-\end{aligned}
-$$
-
-The equivalence may be found using the method in [5](#ref-5), as implemented in the Magma intrinsic `IsEquivalent`.
+The equivalence may be found using the method in [5](#ref-5), as implemented in the Magma function `IsEquivalent`.
 
 ## References
 
