@@ -31,7 +31,7 @@ $$
 
 ## Properties of the ternary cubics
 
-We have checked that each subgroup of the Selmer group listed has trivial intersection with the image of the Mordell–Weil group. (In all examples so far the Mordell–Weil rank is 0, 1 or 2.) Therefore each cubic listed is a **counterexample to the Hasse principle**.
+We have checked that each subgroup of the 3-Selmer group listed has trivial intersection with the image of the Mordell–Weil group. (In all examples so far the Mordell–Weil rank is 0, 1 or 2.) Therefore each cubic listed is a **counterexample to the Hasse principle**.
 
 The ternary cubics listed are minimised and reduced in the sense described in [[4](#ref-4)]. We have also arranged that the reduction mod $p$ at each prime $p$ is geometrically (i.e. over the algebraic closure of $\mathbb{F}_p$) either an irreducible cubic, or the union of a non-singular conic and a line. This guarantees local solubility.
 
