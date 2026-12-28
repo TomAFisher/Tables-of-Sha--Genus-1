@@ -4,13 +4,13 @@ We list elements of order 3 in the Tate–Shafarevich group for elliptic curves 
 
 ## Tables by conductor
 
-- [000000–099999](sha3eqns.000000-099999)
-- [100000–199999](sha3eqns.100000-199999)
-- [200000–299999](sha3eqns.200000-299999)
-- [300000–399999](sha3eqns.300000-399999)
-- [400000–499999](sha3eqns.400000-499999)
-- [500000-99999999](sha3eqns.500000-99999999)
-- [100000000-299999999](sha3eqns.100000000-299999999)
+- [000000–099999](sha3eqns.000000-099999)  (8982 elliptic curves in 5976 isogeny classes)
+- [100000–199999](sha3eqns.100000-199999)  (10762 elliptic curves in 7327 isogeny classes)
+- [200000–299999](sha3eqns.200000-299999)  (11170 elliptic curves in 7822 isogeny classes)
+- [300000–399999](sha3eqns.300000-399999)  (11417 elliptic curves in 7962 isogeny classes)
+- [400000–499999](sha3eqns.400000-499999)  (11304 elliptic curves in 7883 isogeny classes)
+- [500000-99999999](sha3eqns.500000-99999999)  (7016 elliptic curves in 6673 isogeny classes)
+- [100000000-299999999](sha3eqns.100000000-299999999)  (9676 elliptic curves in 9493 isogeny classes)
 
 ## Format of the data
 
@@ -64,19 +64,19 @@ The equivalence may be found using the method in [[5](#ref-5)], as implemented i
 ## References
 
 <a id="ref-1"></a>
-**[1]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  *Explicit n-descent on elliptic curves, I. Algebra*, J. reine angew. Math. **615** (2008), 121–155.
+**[1]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll,  Explicit n-descent on elliptic curves, I. Algebra, *J. reine angew. Math.* **615** (2008), 121–155.
 
 <a id="ref-2"></a>
-**[2]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, *Explicit n-descent on elliptic curves, II. Geometry*, J. reine angew. Math. **632** (2009), 63–84.
+**[2]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, Explicit n-descent on elliptic curves, II. Geometry, *J. reine angew. Math.* **632** (2009), 63–84.
 
 <a id="ref-3"></a>
-**[3]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, *Explicit n-descent on elliptic curves, III. Algorithms*, Math. Comp. **84** (2015), no. 292, 895–922.
+**[3]** J.E. Cremona, T.A. Fisher, C. O'Neil, D. Simon and M. Stoll, Explicit n-descent on elliptic curves, III. Algorithms, *Math. Comp.* **84** (2015), no. 292, 895–922.
 
 <a id="ref-4"></a>
-**[4]** J.E. Cremona, T.A. Fisher and M. Stoll, *Minimisation and reduction of 2-, 3- and 4-coverings of elliptic curves*, Algebra & Number Theory **4** (2010), no. 6, 763–820.
+**[4]** J.E. Cremona, T.A. Fisher and M. Stoll, Minimisation and reduction of 2-, 3- and 4-coverings of elliptic curves, *Algebra & Number Theory* **4** (2010), no. 6, 763–820.
 
 <a id="ref-5"></a>
-**[5]** T.A. Fisher, *Testing equivalence of ternary cubics*, in Algorithmic number theory, F. Hess, S. Pauli, M. Pohst (eds.), Lecture Notes in Comput. Sci., **4076**, Springer, 2006, 333–345.
+**[5]** T.A. Fisher, Testing equivalence of ternary cubics, in *Algorithmic number theory*, F. Hess, S. Pauli, M. Pohst (eds.), Lecture Notes in Comput. Sci., **4076**, Springer, 2006, 333–345.
 
 ---
 
