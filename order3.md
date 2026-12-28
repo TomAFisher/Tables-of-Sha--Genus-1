@@ -4,11 +4,11 @@ We list elements of order 3 in the Tate–Shafarevich group for elliptic curves 
 
 ## Tables by conductor
 
-- 000000–099999
-- 100000–199999
-- 200000–299999
-- 300000–399999
-- 400000–499999
+- [000000–099999](sha3eqns.000000-099999)
+- [100000–199999](sha3eqns.100000-199999)
+- [200000–299999](sha3eqns.200000-299999)
+- [300000–399999](sha3eqns.300000-399999)
+- [400000–499999])sha3eqns.400000-499999)
 - Larger conductor
 
 ## Format of the data
@@ -38,9 +38,9 @@ The ternary cubics listed are minimised and reduced in the sense described in [4
 
 These tables were constructed using programs written in [Magma](https://magma.maths.usyd.edu.au/magma/) by Michael Stoll, Steve Donnelly and myself, based on the papers [1](#ref-1), [2](#ref-2), [3](#ref-3), [4](#ref-4).
 
-An earlier version of these tables (dating from 2013) is available here.
+An earlier version of these tables (dating from 2013) is available [here](https://www.dpmms.cam.ac.uk/~taf1000/g1data/order3.html).
 
-A similar study of elements of $\text{Ш}$ of order 5 is available here.
+A similar study of elements of $\text{Ш}$ of order 5 is available [here](https://www.dpmms.cam.ac.uk/~taf1000/g1data/order5.html).
 
 ## Example
 
@@ -48,8 +48,7 @@ One of the cubics listed for the elliptic curve `24300.z1` is
 
 $$
 \begin{aligned}
-F(x,y,z)={}&3x^3+3y^3+4z^3+8x^2y+4x^2z\\
-&+4y^2x+2y^2z-4z^2x+7z^2y.
+F(x,y,z)={}&3x^3+3y^3+4z^3+8x^2y+4x^2z+4y^2x+2y^2z-4z^2x+7z^2y.
 \end{aligned}
 $$
 
@@ -66,7 +65,7 @@ $$
 F\bigl(&36x-28y-20z,\\
        &9x+48y+15z,\\
        &9x-32y+35z\bigr)
-       =2^4\cdot 3^5\cdot 5^2\,G(x,y,z).
+       =2^4 \cdot 3^5 \cdot 5^2 \cdot G(x,y,z).
 \end{aligned}
 $$
 
