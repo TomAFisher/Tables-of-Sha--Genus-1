@@ -8,7 +8,7 @@ We list elements of order 3 in the Tate–Shafarevich group for elliptic curves 
 - [100000–199999](sha3eqns.100000-199999)
 - [200000–299999](sha3eqns.200000-299999)
 - [300000–399999](sha3eqns.300000-399999)
-- [400000–499999])sha3eqns.400000-499999)
+- [400000–499999](sha3eqns.400000-499999)
 - Larger conductor
 
 ## Format of the data
@@ -22,7 +22,7 @@ The first line of each entry specifies an elliptic curve $E$ over $\mathbb{Q}$. 
 5. The invariant factors of the torsion subgroup.
 6. The analytic order of $\text{Ш}$.
 
-We then list $(3^k-1)/2$ ternary cubics representing a subgroup of the 3-Selmer group of $E$ isomorphic to $(\mathbb{Z}/3\mathbb{Z})^k$, where $k=2$ or $4$ (the latter in only 23 cases so far, listed here). Each ternary cubic represents a non-zero element of the subgroup and its inverse. The coefficients are listed in the order
+We then list $(3^k-1)/2$ ternary cubics representing a subgroup of the 3-Selmer group of $E$ isomorphic to $(\mathbb{Z}/3\mathbb{Z})^k$, where $k=2$ or $4$ (the latter in only 23 cases so far, listed [here](sha3-list-wide.txt)). Each ternary cubic represents a non-zero element of the subgroup and its inverse. The coefficients are listed in the order
 
 $$
 x^3,\quad y^3,\quad z^3,\quad x^2y,\quad x^2z,\quad y^2x,\quad y^2z,\quad z^2x,\quad z^2y,\quad xyz.
